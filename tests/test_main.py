@@ -9,7 +9,7 @@ def test_root():
 
     assert response.status_code == 200
     assert response.json() == {
-        "message": "Inference Platform API"
+        "landing": "h"
     }
 
 

@@ -1,11 +1,14 @@
 from fastapi import FastAPI
+from app.routes.inference import router
 
 app = FastAPI(title="Inference Platform")
+
+app.include_router(router)
 
 
 @app.get("/")
 def root():
-    return {"message": "Inference Platform API"}
+    return {"landing": "h"}
 
 
 @app.get("/health")

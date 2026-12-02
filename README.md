@@ -13,10 +13,15 @@ a scalable and reliable AI inference platform.
 
 ## Current Features
 
-- REST API foundation
+- REST API with FastAPI
 - Health check endpoint
-- Automated API testing
-- Continuous Integration
+- Pydantic request validation
+- Automatic default parameter handling
+- Modular API routing with APIRouter
+- Separation of routing and business logic
+- Simulated text inference
+- Unit and integration testing
+- Automated CI with GitHub Actions
 
 ## Local Development
 
