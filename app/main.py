@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+from fastapi import HTTPException
 from app.routes.inference import router
 
 app = FastAPI(title="Inference Platform")

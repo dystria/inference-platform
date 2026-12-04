@@ -16,12 +16,27 @@ a scalable and reliable AI inference platform.
 - REST API with FastAPI
 - Health check endpoint
 - Pydantic request validation
-- Automatic default parameter handling
-- Modular API routing with APIRouter
-- Separation of routing and business logic
+- Modular API routing
+- Layered architecture (router, service, repository)
 - Simulated text inference
+- UUID-based inference job identification
+- In-memory job storage
+- Job creation, retrieval, listing and deletion
+- HTTP exception handling
 - Unit and integration testing
+- Test isolation using Pytest fixtures
 - Automated CI with GitHub Actions
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | / | Root endpoint |
+| GET | /health | Health check |
+| POST | /inference | Create inference job |
+| GET | /inference | List all jobs |
+| GET | /inference/{job_id} | Retrieve a job |
+| DELETE | /inference/{job_id} | Delete a job |
 
 ## Local Development
 
